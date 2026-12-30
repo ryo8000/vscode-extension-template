@@ -1,3 +1,6 @@
+*.vsix
+.devcontainer/**
+.github/**
 .vscode/**
 .vscode-test/**
 out/**
